@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+:root {
+    --background--osnovnoy: #EEEEF0;
+    --background--white: #fff;
+    --text-color: #415973;
+    --opacity--btn: #E6EBF1;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Inter", sans-serif;
+    background-color: var(--background--osnovnoy);
+    display: flex;
+    flex-direction: column;  
+    min-height: 100vh;
+}
+
+button {
+     font-family: "Inter", sans-serif;
+}
+
+header {
+            background: var(--background--white);
+            border-bottom: 1px solid #D9D9D9;
+            padding: 0 32px;
+            height: 64px;
+        }
+
+        .header-search {
+            background: #EDEEF0;
+            border: none;
+            border-radius: 8px;
+            padding: 8px 16px;
+            font-size: 16px;
+        }
+       
+        .header-avatar {
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        a {
+            text-decoration: none;
+            color: var(--text-color);
+        }
+
+        li {
+            list-style: none;
+        }
+
+        .links__nav {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            border-bottom: 1px solid #A6A6A6;
+            width: 170px;
+            padding: 0px 0px 20px;
+        }
+
+        .language__wrapper p {
+            color: #999;
+            font-size: 12px;
+        }
+
+        .left-links {
+            margin-top: 20px;
+            margin-left: 77px;
+        }
+
+        .wrapper__col {
+            display: flex;
+        }
+        
+      .profile__img {
+    width: 230px;
+    height: 342px;
+    object-fit: cover;
+    image-rendering: auto;
+    border-radius: 8px;
+}
+
+.profile-details span {
+    color: #415973;
+}
+
+.logout {
+        color: #415973;
+        background: none;
+        border: none;
+        font-size: 16px;
+        cursor: pointer;
+        padding: 0;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.logout:hover {
+    text-decoration: underline;
+}
+
+.name__flex {
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    gap: 14px;
+    padding: 8px 0px;
+}
+
+.elif__wrap {
+    display: flex;
+    justify-content: end;
+    padding: 20px 0px;
+    gap: 14px;
+}
+
+.links__nav a {
+    font-size: 16px;
+}

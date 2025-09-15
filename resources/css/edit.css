@@ -1,0 +1,19 @@
+.avatar {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+}
+
+h2 {
+    margin-bottom: 10px;
+}
+
+.form__wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.save__btn {
+    padding: 10px 20px;
+}

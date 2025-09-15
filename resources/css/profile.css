@@ -1,0 +1,455 @@
+  /* Main grid layout */
+        .container {
+            display: grid;
+            grid-template-columns: 260px 1fr;
+            gap: 24px;
+            max-width: 1000px;
+            margin: 32px auto;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+
+        .sidebar-menu {
+            background: var(--background--white);
+            border-radius: 12px;
+            box-shadow: 0 1px 2px #e0e0e0;
+            padding: 20px 0px;
+            min-width: 180px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .sidebar-menu a {
+            display: block;
+            color: var(--text-color);
+            text-decoration: none;
+            padding: 8px 22px;
+            font-size: 17px;
+            border-left: 3px solid transparent;
+            transition: background .2s, border .2s, color .2s;
+        }
+
+        .sidebar-menu a:hover {
+            background: #F1F2F4;
+            color: #3d5163;
+            border-left: 3px solid #415973;
+        }
+
+        .sidebar-card, .sidebar-card-empty {
+            background: var(--background--white);
+            border-radius: 12px;
+            min-height: 68px;
+            padding: 12px;
+            font-size: 15px;
+            color: #000000;
+            margin-bottom: 0;
+        }
+
+        .sidebar-card-empty span {
+            color: #999;
+        }
+
+        /* Main profile area */
+        .profile-main {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+
+        /* Profile header info */
+        .profile-header {
+            background: var(--background--white);
+            border-radius: 12px;
+            display: flex;
+            gap: 26px;
+            padding: 36px 32px;
+            align-items: flex-start;
+        }
+        .profile-avatar-block {
+            flex-shrink: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .profile-avatar {
+            width: 170px;
+            height: 230px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .profile-edit-btn {
+            background: #E6EBF1;
+            color: #567094;
+            border: none;
+            border-radius: 6px;
+            padding: 7px 18px;
+            font-size: 15px;
+            cursor: pointer;
+            margin-top: 8px;
+        }
+        .profile-info {
+            flex: 1;
+        }
+        .profile-title {
+            font-size: 24px;
+            font-weight: 600;
+            margin-top: 0;
+            margin-bottom: 6px;
+            color: #000000;
+        }
+        
+        .profile-subtext {
+            font-size: 13px;
+            color: #878b93;
+            margin-bottom: 14px;
+        }
+
+       .profile-details {
+    display: grid;
+    grid-template-columns: 120px 1fr;
+    column-gap: 118px;
+    font-size: 15px;
+    margin-bottom: 7px;
+}
+
+
+.profile-details-label {
+    color: #a1a4ae;
+    white-space: nowrap;
+    display: block;
+    padding-bottom: 16px;
+}
+
+        .profile-actions {
+            display: flex;
+            justify-content: center;
+            margin-top: 20px;
+            margin-bottom: 20px;
+        }
+
+        .profile-stats {
+            display: flex;
+            gap: 26px;
+            font-size: 16px;
+            margin-top: 20px;
+            margin-bottom: 8px;
+            justify-content: center;
+            border-top: 1px solid #A6A6A6;
+            padding-top: 25px;
+        }
+        
+        .profile-stats-block {
+            text-align: center;
+        }
+        .profile-stats-num {
+            font-size: 19px;
+            font-weight: 600;
+            color: #253854;
+        }
+        .profile-stats-label {
+            color: #a1a3a8;
+            font-size: 13px;
+        }
+
+        /* Фотографии мини-превью */
+        .profile-photos {
+            background: var(--background--white);
+            border-radius: 12px;
+            padding: 18px 20px 16px 20px;
+            margin-bottom: 0;
+        }
+
+        .profile-photos-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 12px;
+        }
+
+        .profile-photos-title {
+            font-size: 18px;
+            font-weight: 600;
+        }
+
+        .profile-photos-count {
+            color: #828795;
+            font-size: 14px;
+            margin-left: 6px;
+        }
+
+        .profile-photos-showall {
+            font-size: 14px;
+            color: #527ec7;
+            cursor: pointer;
+            text-decoration: none;
+        }
+
+        .photos-list {
+            display: grid;
+            grid-template-columns: repeat(5, 70px);
+            gap: 12px;
+        }
+
+        .photos-list img {
+            width: 70px;
+            height: 54px;
+            object-fit: cover;
+            border-radius: 6px;
+        }
+        .profile-divider {
+            height: 2px;
+            background: #f1f1f6;
+            border: none;
+            margin: 16px 0;
+        }
+
+        /* Стена — записи */
+        .profile-feed {
+            background: var(--background--white);
+            border-radius: 12px;
+            padding: 20px 24px;
+        }
+
+        .feed-entry {
+            margin-bottom: 18px;
+        }
+        .feed-header {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 6px;
+        }
+
+        .feed-avatar {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+        .feed-author {
+            font-size: 16px;
+            font-weight: 600;
+            color: #000000;
+        }
+
+        .feed-date {
+            color: #aaafb6;
+            font-size: 13px;
+            margin-left: 9px;
+        }
+
+        .feed-text {
+            margin-bottom: 8px;
+            font-size: 15px;
+            color: #000000;
+        }
+
+        .feed-photos {
+            display: flex;
+            gap: 10px;
+        }
+
+        .feed-photos img {
+            width: 110px;
+            height: 83px;
+            border-radius: 6px;
+            object-fit: cover;
+        }
+
+        .sidebar-menu, .profile-header, .sidebar-card-empty, .profile-photos, .profile-feed {
+            border: 1px solid #D9D9D9;
+        }
+
+        .status {
+            color: #999;
+        }
+
+        .row-status {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .profile-subtext {
+            padding-bottom: 23px;
+            border-bottom: 1px solid #A6A6A6;
+        }
+
+        .edit__wrap {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .edit__wrap button {
+            background-color: #E6EBF1;
+            color: #415973;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+            width: 100%;
+        }
+
+        .empty {
+           color: #a1a4ae;
+        }
+
+    .add__news {
+    position: fixed;
+    bottom: 50px;
+    right: 50px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: #527ec7;
+    color: #E6EBF1;
+    text-align: center;
+    line-height: 60px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+    user-select: none;
+    transition: background-color 0.3s, transform 0.3s;
+    z-index: 1050;
+    display: flex;
+    justify-content: center;
+}
+
+.add__news:hover {
+    background-color: #3a5a9f;
+    transform: scale(1.1);
+}
+
+/* Класс для скрытия кнопки с анимацией */
+.add__news.hide {
+    opacity: 0;
+    pointer-events: none;
+    transform: scale(0);
+    transition: all 0.3s ease;
+}
+
+.img {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.popup-blur-wrapper {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    backdrop-filter: blur(4px);
+    background-color: rgba(0, 0, 0, 0.4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+}
+
+.modal-window {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    width: 30%;
+    height: 30%;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+    position: relative;
+}
+
+.modal-close {
+    position: absolute;
+    top: 20px;
+    font-size: 24px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.window__wrap {
+    padding: 40px;
+}
+
+.modal-window form textarea {
+    width: 100%;
+    min-height: 40px;       
+    max-height: 250px;      
+    padding: 10px 12px;     
+    margin-top: 2rem;
+    margin-bottom: 10px;
+    resize: vertical;       
+    border: none;
+    border-bottom: 1px solid #a1a4ae;  
+    border-radius: 4px 4px 0 0;
+    font-size: 16px;
+    line-height: 1.4;
+    font-weight: 400;
+    color: #111;
+    background-color: #f9f9f9;
+    transition: border-color 0.3s ease, background-color 0.3s ease;
+    box-sizing: border-box;
+    resize: none;
+}
+
+.modal-window form textarea::placeholder {
+    color: #999;
+    font-weight: 300;
+}
+
+.modal-window form textarea:focus {
+    outline: none;
+}
+
+.modal-window form input[type="file"] {
+    display: block;
+    margin-bottom: 10px;
+}
+
+.modal-window form button {
+    padding: 10px 20px;
+    background-color: #527ec7;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.modal-window form button:hover {
+    background-color: #3a5a9f;
+}
+
+
+.can_flex {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+photos-gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.photo-item {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.photo-item:hover {
+    transform: scale(1.1);
+}
